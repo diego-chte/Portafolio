@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Diego Chicaiza</title>
-    <link rel="icon" href="https://github.com/htmlpapu/Assets-Portafolio/blob/main/fav_icon_64x.png?raw=true" type="image/png">
+    <title>Diego Chicaiza | International Operations & AI Automation</title>
+    <meta name="description" content="Diego Chicaiza: international operations, supply chain analytics and AI workflow automation. Based in Quito, Ecuador.">
+    <link rel="icon" href="https://github.com/diego-chte/Assets-Portafolio/blob/main/fav_icon_64x.png?raw=true" type="image/png">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,7 +49,7 @@
         /* SIDEBAR */
         .sidebar {
             width: 300px;
-            padding: 4rem 2.5rem;
+            padding: 2.5rem 2.5rem 2rem;
             position: sticky;
             top: 0;
             height: 100vh;
@@ -67,7 +68,7 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
         }
         .avatar-small {
             width: 40px; height: 40px; border-radius: 50%;
@@ -77,7 +78,7 @@
         .brand:hover .avatar-small { filter: grayscale(0%); border-color: var(--accent); }
 
         /* NAV */
-        .nav-links { display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 3rem; }
+        .nav-links { display: flex; flex-direction: column; gap: 0.45rem; margin-bottom: 1.75rem; }
 
         .section-label-sidebar {
             font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.2px;
@@ -105,7 +106,7 @@
         .nav-item.active::before { content: '●'; }
 
         /* EXPERIENCE */
-        .sidebar-exp-list { display: flex; flex-direction: column; gap: 1.2rem; margin-bottom: 3rem; }
+        .sidebar-exp-list { display: flex; flex-direction: column; gap: 0.85rem; margin-bottom: 1.75rem; }
         .sidebar-exp-item { display: flex; flex-direction: column; }
         .exp-role { font-size: 0.88rem; font-weight: 600; color: #fff; }
         .exp-company { font-size: 0.82rem; color: var(--text-muted); }
@@ -274,7 +275,7 @@
             }
             .nav-links { flex-direction: row; flex-wrap: wrap; gap: 1.25rem; margin-bottom: 2rem; }
             .nav-item::before { display: none; }
-            .sidebar-exp-list { display: none; }
+            .sidebar-exp-list { gap: 0.9rem; margin-bottom: 2rem; }
             .main-content { padding: 3rem 1.5rem; }
             .project-gallery { grid-template-columns: 1fr; }
             .project-content { padding: 1.75rem; }
@@ -290,31 +291,37 @@
     <aside class="sidebar">
         <div>
             <a href="#" class="brand">
-                <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/Foto%20de%20perfil.jpg?raw=true"
+                <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/Foto%20de%20perfil.jpg?raw=true"
                      class="avatar-small" alt="Diego Chicaiza">
                 <span>Diego Chicaiza</span>
             </a>
 
             <nav class="nav-links">
                 <div class="section-label-sidebar">Projects</div>
+                <a href="#operations" class="nav-item" data-section="operations">International Operations</a>
+                <a href="#qtgc"       class="nav-item" data-section="qtgc">QTGC Inventory System</a>
                 <a href="#tires"      class="nav-item" data-section="tires">Tire Market Assessment</a>
                 <a href="#anton"      class="nav-item" data-section="anton">Anton Oil Intelligence</a>
                 <a href="#nestle"     class="nav-item" data-section="nestle">Nestlé Intelligence</a>
-                <a href="#qtgc"       class="nav-item" data-section="qtgc">QTGC Cost Tower</a>
                 <a href="#ministerio" class="nav-item" data-section="ministerio">Export Strategy</a>
             </nav>
 
             <div class="section-label-sidebar">Experience</div>
             <div class="sidebar-exp-list">
                 <div class="sidebar-exp-item">
-                    <span class="exp-role">Logistics Analyst (Trainee)</span>
-                    <span class="exp-company">Quito Tenis & Golf Club</span>
-                    <span class="exp-date">Present</span>
+                    <span class="exp-role">International Operations</span>
+                    <span class="exp-company">Zubral LLC (Remote)</span>
+                    <span class="exp-date">May 2026 – Present</span>
                 </div>
                 <div class="sidebar-exp-item">
-                    <span class="exp-role">Operations & Finance Assistant</span>
+                    <span class="exp-role">Logistics &amp; Management Control Analyst</span>
+                    <span class="exp-company">Quito Tenis &amp; Golf Club</span>
+                    <span class="exp-date">May 2025 – Apr 2026</span>
+                </div>
+                <div class="sidebar-exp-item">
+                    <span class="exp-role">Junior Pricing &amp; Finance Assistant</span>
                     <span class="exp-company">Geotransport S.A.</span>
-                    <span class="exp-date">2025</span>
+                    <span class="exp-date">Oct 2024 – Apr 2025</span>
                 </div>
                 <div class="sidebar-exp-item">
                     <span class="exp-role">Imports Intern</span>
@@ -322,9 +329,9 @@
                     <span class="exp-date">2024</span>
                 </div>
                 <div class="sidebar-exp-item">
-                    <span class="exp-role">Technical Advisor (Internship)</span>
-                    <span class="exp-company">Ministerio de Producción</span>
-                    <span class="exp-date">2023</span>
+                    <span class="exp-role">Market Strategy Intern</span>
+                    <span class="exp-company">Ministry of Production, Ecuador</span>
+                    <span class="exp-date">May – Jul 2023</span>
                 </div>
             </div>
         </div>
@@ -332,7 +339,7 @@
         <div class="contact-area">
             <div class="section-label-sidebar">Connect</div>
             <a href="https://www.linkedin.com/in/diego-chicaiza-tenemaza/" target="_blank">LinkedIn ↗</a>
-            <a href="/cdn-cgi/l/email-protection#5e3a373b3931703d36373d3f37243f1e3b263f332e323b703d3133">Email ↗</a>
+            <a href="mailto:ysaacwld@gmail.com">Email ↗</a>
         </div>
     </aside>
 
@@ -340,17 +347,43 @@
     <main class="main-content">
 
         <section class="profile-header">
-            <h1>Business Analyst focused on <span class="highlight">Strategy & Financial Impact.</span></h1>
+            <h1>International operations, powered by <span class="highlight">data & AI automation.</span></h1>
             <p class="bio-text">
-                I turn raw customs data into investment theses and operational decisions.
-                My work sits at the intersection of <span class="highlight">financial engineering</span>,
-                BI architecture, and supply chain strategy — with a track record of surfacing
-                seven-figure opportunities from datasets others would overlook.
+                I coordinate exports across Latin America and build the tools that keep them moving:
+                <span class="highlight">Python systems, Notion databases and AI agents</span> with human approval.
+                My background is in foreign trade, supply chain and market intelligence.
             </p>
         </section>
 
         <section id="projects">
             <h2>Selected Work</h2>
+
+            <!-- INTERNATIONAL OPERATIONS -->
+            <article id="operations" class="project-block" style="cursor:default;">
+                <div class="project-content">
+                    <div class="project-top-row">
+                        <span class="project-metric">18 Shipments · 10 Markets</span>
+                        <span class="project-tag">Operations · AI Automation · Current Role</span>
+                    </div>
+                    <h3 class="project-title">International Operations for a Licensed Consumer Brand</h3>
+                    <p class="project-desc">
+                        At Zubral LLC I coordinate export documentation for <strong>10 Latin American markets</strong>,
+                        working with the producer, freight agents, customs brokers and customers. I also built a sourcing
+                        pipeline of about <strong>80 candidate manufacturers in 15 countries</strong> and the systems behind
+                        daily work: 10 Notion databases, a proforma app and AI agents with human approval.
+                        The weekly pipeline report now runs on a schedule in <strong>6–8 minutes</strong>.
+                    </p>
+                    <div class="stack-row" style="margin-bottom:0;">
+                        <span class="stack-pill">Python</span>
+                        <span class="stack-pill">AI Agents</span>
+                        <span class="stack-pill">Notion</span>
+                        <span class="stack-pill">Google Apps Script</span>
+                        <span class="stack-pill">HubSpot</span>
+                        <span class="stack-pill">QuickBooks Online</span>
+                    </div>
+                    <p class="disclaimer">Company data, partners and products are confidential and not shown here.</p>
+                </div>
+            </article>
 
             <!-- QTGC -->
             <a href="project-qtgc.html" id="qtgc" class="project-block">
@@ -426,7 +459,7 @@
 
             <!-- ANTON OIL -->
             <a href="project-anton.html" id="anton" class="project-block">
-                <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/ANTON_HEADER.jpg?raw=true"
+                <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/ANTON_HEADER.jpg?raw=true"
                      class="project-header-img header-contain" alt="Anton Oil Header">
                 <div class="project-content">
                     <div class="project-top-row">
@@ -448,11 +481,11 @@
                     </div>
                     <div class="project-gallery">
                         <div class="gallery-item">
-                            <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/ANTON_VISTA1.png?raw=true" alt="Market Overview">
+                            <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/ANTON_VISTA1.png?raw=true" alt="Market Overview">
                             <div class="gallery-caption">Strategic Market Overview</div>
                         </div>
                         <div class="gallery-item">
-                            <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/ANTON_VISTA2.png?raw=true" alt="Financial Optimization">
+                            <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/ANTON_VISTA2.png?raw=true" alt="Financial Optimization">
                             <div class="gallery-caption">Financial & Customs Optimization</div>
                         </div>
                     </div>
@@ -462,7 +495,7 @@
 
             <!-- NESTLÉ -->
             <a href="project-nestle.html" id="nestle" class="project-block">
-                <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/Header_Nestle.png?raw=true"
+                <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/Header_Nestle.png?raw=true"
                      class="project-header-img header-contain" alt="Nestlé Cover">
                 <div class="project-content">
                     <div class="project-top-row">
@@ -483,11 +516,11 @@
                     </div>
                     <div class="project-gallery">
                         <div class="gallery-item">
-                            <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/Vista%204.png?raw=true" alt="Financial Simulator">
+                            <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/Vista%204.png?raw=true" alt="Financial Simulator">
                             <div class="gallery-caption">What-If Financial Simulator</div>
                         </div>
                         <div class="gallery-item">
-                            <img src="https://github.com/htmlpapu/Assets-Portafolio/blob/main/Vista%201.png?raw=true" alt="Competitive Landscape">
+                            <img src="https://github.com/diego-chte/Assets-Portafolio/blob/main/Vista%201.png?raw=true" alt="Competitive Landscape">
                             <div class="gallery-caption">Competitive Market Landscape</div>
                         </div>
                     </div>
@@ -518,12 +551,12 @@
                     <div class="project-gallery">
                         <a href="https://drive.google.com/file/d/1aNye18EtJOdZ52E2yhBb9ySV2M3o4Hj0/view?usp=sharing"
                            target="_blank" class="gallery-item">
-                            <img src="https://github.com/htmlpapu/portafolio-assets/blob/main/Rentabilidad_Mercado.png?raw=true" alt="Financial Model">
+                            <img src="https://github.com/diego-chte/portafolio-assets/blob/main/Rentabilidad_Mercado.png?raw=true" alt="Financial Model">
                             <div class="gallery-caption">Financial Model (IRR / NPV) ↗</div>
                         </a>
                         <a href="https://drive.google.com/file/d/11bXwxvyDIBt5VV85xY7GkKE87j1dA7Al/view?usp=sharing"
                            target="_blank" class="gallery-item">
-                            <img src="https://github.com/htmlpapu/portafolio-assets/blob/main/Estudio_Mercado.png?raw=true" alt="Market Study">
+                            <img src="https://github.com/diego-chte/portafolio-assets/blob/main/Estudio_Mercado.png?raw=true" alt="Market Study">
                             <div class="gallery-caption">Market Analysis (South Korea) ↗</div>
                         </a>
                     </div>
@@ -535,19 +568,28 @@
 </div>
 
 <!-- SCROLL-SPY -->
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-    const sections  = ['qtgc', 'tires', 'anton', 'nestle', 'ministerio'];
+<script>
+    const sections  = ['operations', 'qtgc', 'tires', 'anton', 'nestle', 'ministerio'];
     const navItems  = {};
     sections.forEach(id => {
         navItems[id] = document.querySelector(`.nav-item[data-section="${id}"]`);
     });
 
     function updateNav() {
-        const threshold = window.scrollY + window.innerHeight * 0.38;
+        const line = window.innerHeight * 0.38;
         let active = null;
         for (const id of sections) {
             const el = document.getElementById(id);
-            if (el && el.offsetTop <= threshold) active = id;
+            if (el && el.getBoundingClientRect().top <= line) active = id;
         }
         sections.forEach(id => {
-            if (navItems[id]) navItems[id].classList.toggle('active', i
+            if (navItems[id]) navItems[id].classList.toggle('active', id === active);
+        });
+    }
+
+    window.addEventListener('scroll', updateNav, { passive: true });
+    window.addEventListener('resize', updateNav);
+    updateNav();
+</script>
+</body>
+</html>
